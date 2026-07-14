@@ -1,0 +1,5 @@
+TEAM_ID=
+BUNDLE_ID=io.qualune.sample.ios
+APP_NAME=Qualune Sample
+FRAMEWORK_SEARCH_PATHS=$(inherited) $(SRCROOT)/../../ios/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
+OTHER_LDFLAGS=$(inherited) -framework QualuneIos
